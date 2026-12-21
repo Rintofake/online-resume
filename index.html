@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Karin Mahachai — Computer Science Student Resume">
+<title>Karin Mahachai | Resume</title>
+<style>
+:root{--navy:#102a56;--blue:#1677b8;--cyan:#28a8d8;--ink:#17243a;--muted:#617087;--line:#dce6f0;--soft:#f3f7fb}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#eaf3fb,#f7f9fc 55%,#e9f2fb);color:var(--ink);font-family:Arial,"Noto Sans Thai",Tahoma,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}a:hover{color:var(--blue)}
+.topbar{max-width:1080px;margin:20px auto 14px;padding:0 22px;display:flex;justify-content:flex-end}
+.lang{display:flex;gap:5px;padding:5px;border:1px solid var(--line);background:#fff;border-radius:999px}
+.lang button{border:0;background:transparent;color:var(--muted);padding:9px 17px;border-radius:999px;font-weight:700;cursor:pointer}
+.lang button.active{background:var(--navy);color:#fff}
+.resume{max-width:1080px;margin:0 auto 35px;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 18px 50px #102a561f}
+.hero{display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center;padding:35px 42px;background:linear-gradient(120deg,#102a56,#17447d 65%,#087eae);color:#fff}
+.eyebrow{font-size:12px;letter-spacing:2px;color:#9de2ff;font-weight:bold;margin:0 0 7px}
+h1{font-size:clamp(29px,5vw,44px);line-height:1.2;margin:0 0 8px}
+.role{font-size:15px;color:#e3f4ff;margin:0 0 17px}
+.contact{display:flex;flex-wrap:wrap;gap:7px 17px;font-size:13px;color:#e5f3ff}.contact a{text-decoration:underline;text-underline-offset:3px}
+.portrait{width:135px;height:165px;object-fit:cover;object-position:center 24%;border:5px solid #ffffffdf;border-radius:15px;box-shadow:0 12px 28px #071b3a55;background:#d9e8f5}
+.content{display:grid;grid-template-columns:305px 1fr}
+aside{background:#f5f8fc;padding:32px 28px;border-right:1px solid var(--line)}
+main{padding:32px 40px}
+section{margin-bottom:28px}section:last-child{margin-bottom:0}
+h2{font-size:16px;color:var(--navy);margin:0 0 15px;padding-bottom:9px;border-bottom:2px solid var(--cyan)}
+h3{font-size:14px;line-height:1.45;margin:0 0 5px;color:#1b2d49}
+p{margin:7px 0}.school{margin-bottom:20px}.school p,.detail{font-size:13px;color:#46566d}
+.highlight{color:var(--blue);font-weight:bold;font-size:13px}
+.label{font-size:12px;font-weight:bold;color:var(--navy);margin:11px 0 3px}
+.skill{display:inline-block;background:#e5f1fa;color:#164b7b;padding:5px 10px;border-radius:7px;font-size:12px;margin:3px}
+.project{margin-bottom:21px}.tools{font-size:12px;color:var(--blue);font-style:italic;margin:4px 0 8px}
+ul{margin:8px 0 0;padding-left:20px}li{padding:3px 0;font-size:14px;color:#40516a}
+.objective{font-size:15px;color:#40516a}.availability{display:inline-block;margin-top:12px;padding:9px 13px;border-radius:8px;background:#eaf6fc;color:#12699a;font-size:13px;font-weight:bold}
+.activity{padding-bottom:12px;border-bottom:1px solid #edf1f5;margin-bottom:12px;font-size:14px;color:#40516a}
+footer{text-align:center;padding:15px;color:#8a98aa;font-size:12px;border-top:1px solid #edf1f5}
+[data-lang]{display:none}[data-lang].show{display:block}.inline[data-lang]{display:none}.inline[data-lang].show{display:inline}
+@media(max-width:760px){.topbar{margin-top:13px}.resume{margin:0 10px 20px;border-radius:15px}.hero{padding:26px 22px;gap:13px}.portrait{width:100px;height:125px}.contact{display:grid;gap:5px}.content{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line);padding:25px 23px}main{padding:25px 23px 32px}}
+@media(max-width:420px){.hero{grid-template-columns:1fr}.portrait{width:112px;height:135px}.contact{font-size:12px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="lang" aria-label="Choose language">
+<button id="thBtn" class="active" type="button" onclick="setLanguage('th')">ไทย</button>
+<button id="enBtn" type="button" onclick="setLanguage('en')">English</button>
+</div></div>
+<div class="resume">
+<header class="hero">
+<div>
+<p class="eyebrow">CURRICULUM VITAE</p>
+<h1><span data-lang="th" class="show">กรินทร์ มหาชัย</span><span data-lang="en" class="inline">Karin Mahachai</span></h1>
+<p class="role"><span data-lang="th" class="show">นักศึกษาสหกิจศึกษา / ฝึกงาน สาขาวิทยาการคอมพิวเตอร์</span><span data-lang="en" class="inline">Computer Science Intern / Cooperative Education Student</span></p>
+<div class="contact">
+<span>☎ 064-4862-115</span>
+<a href="mailto:Karin.mah@rmutto.ac.th">✉ Karin.mah@rmutto.ac.th</a>
+<a href="https://github.com/Rintofake" target="_blank" rel="noopener">GitHub: Rintofake</a>
+<a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+</div>
+<img class="portrait" src="profile.webp" alt="Karin Mahachai profile photo">
+</header>
+<div class="content">
+<aside>
+<section>
+<h2><span data-lang="th" class="show">ประวัติการศึกษา</span><span data-lang="en" class="inline">EDUCATION</span></h2>
+<div class="school">
+<h3><span data-lang="th" class="show">มหาวิทยาลัยเทคโนโลยีราชมงคลตะวันออก วิทยาเขตบางพระ</span><span data-lang="en" class="inline">Rajamangala University of Technology Tawan-ok, Bangpra Campus</span></h3>
+<p><span data-lang="th" class="show">วิทยาศาสตรบัณฑิต (วท.บ.) สาขาวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์และเทคโนโลยี</span><span data-lang="en" class="inline">Bachelor of Science (B.Sc.) in Computer Science, Faculty of Science and Technology</span></p>
+<p class="highlight"><span data-lang="th" class="show">คาดว่าจะสำเร็จการศึกษา: 2570 | GPAX: 1.70</span><span data-lang="en" class="inline">Expected Graduation: 2027 | GPAX: 1.70</span></p>
+<p><b><span data-lang="th" class="show">รายวิชาที่เกี่ยวข้อง:</span><span data-lang="en" class="inline">Relevant Coursework:</span></b> Software Engineering</p>
+</div>
+<div class="school">
+<h3>EEC Engineer Laemchabang</h3>
+<p><span data-lang="th" class="show">ประกาศนียบัตรวิชาชีพ (ปวช.) และประกาศนียบัตรวิชาชีพชั้นสูง (ปวส.) สาขา Computer Graphic</span><span data-lang="en" class="inline">Vocational Certificate and High Vocational Certificate in Computer Graphic</span></p>
+<p class="highlight"><span data-lang="th" class="show">สำเร็จการศึกษา: 2569 | GPAX: 2.87</span><span data-lang="en" class="inline">Graduated: 2026 | GPAX: 2.87</span></p>
+<p><b><span data-lang="th" class="show">รายวิชาที่เกี่ยวข้อง:</span><span data-lang="en" class="inline">Relevant Coursework:</span></b> Design, Photography</p>
+</div>
+</section>
+<section>
+<h2><span data-lang="th" class="show">ทักษะทางเทคนิค</span><span data-lang="en" class="inline">TECHNICAL SKILLS</span></h2>
+<div class="label"><span data-lang="th" class="show">ภาษาโปรแกรม</span><span data-lang="en" class="inline">Programming Language</span></div>
+<span class="skill">Python</span>
+<div class="label"><span data-lang="th" class="show">เครื่องมือพัฒนา</span><span data-lang="en" class="inline">Developer Tools</span></div>
+<span class="skill">Visual Studio Code</span>
+</section>
+<section>
+<h2><span data-lang="th" class="show">ทักษะเสริมและภาษา</span><span data-lang="en" class="inline">LANGUAGES</span></h2>
+<p class="detail">• <span data-lang="th" class="show">ภาษาไทย: ภาษาแม่</span><span data-lang="en" class="inline">Thai: Native</span></p>
+<p class="detail">• <span data-lang="th" class="show">ภาษาอังกฤษ: อ่านศัพท์ทางเทคนิคได้</span><span data-lang="en" class="inline">English: Technical Reading</span></p>
+</section>
+</aside>
+<main>
+<section>
+<h2><span data-lang="th" class="show">เป้าหมายการฝึกงาน</span><span data-lang="en" class="inline">CAREER OBJECTIVE</span></h2>
+<p class="objective"><span data-lang="th" class="show">ต้องการเข้ารับการฝึกงานสหกิจศึกษาที่ Space Inspirium ในตำแหน่ง Software Engineering เพื่อเก็บเกี่ยวประสบการณ์การทำงานจริง พัฒนาทักษะการเขียนโปรแกรม และเรียนรู้เพื่อเติบโตในสายงานพัฒนาซอฟต์แวร์</span><span data-lang="en" class="inline">Seeking a Cooperative Education (Co-op) position in Software Engineering at Space Inspirium to gain hands-on work experience, strengthen coding skills, and continuously learn and grow within the software development field.</span></p>
+<div class="availability"><span data-lang="th" class="show">ช่วงเวลาที่พร้อมปฏิบัติงาน: 22 มีนาคม – 22 พฤษภาคม 2570 (ฝึกงาน)</span><span data-lang="en" class="inline">Availability: March 22 – May 22, 2027 (Internship)</span></div>
+</section>
+<section>
+<h2><span data-lang="th" class="show">โครงงานและผลงาน</span><span data-lang="en" class="inline">ACADEMIC &amp; PERSONAL PROJECTS</span></h2>
+<div class="project">
+<h3><span data-lang="th" class="show">1. โครงการออกแบบห้องเรียนใหม่</span><span data-lang="en" class="inline">1. Classroom Redesign Project</span></h3>
+<p class="tools">Tools: SketchUp</p>
+<ul>
+<li><span data-lang="th" class="show">ออกแบบโครงสร้างและผังการจัดวางห้องเรียน</span><span data-lang="en" class="inline">Designed the structural layout of the classroom.</span></li>
+<li><span data-lang="th" class="show">ทดลองจัดวางและทดสอบการใช้งานห้องปฏิบัติการคอมพิวเตอร์จริง</span><span data-lang="en" class="inline">Conducted real-world testing and arrangement of a computer lab.</span></li>
+<li><span data-lang="th" class="show">ใช้เวลา 2 เดือนในการค้นคว้า ทดสอบ และตรวจสอบรูปแบบการจัดวาง</span><span data-lang="en" class="inline">Completed two months of research, testing, and layout verification.</span></li>
+</ul>
+</div>
+<div class="project">
+<h3><span data-lang="th" class="show">2. สื่อการเรียนการสอนรายวิชา Computer Graphic</span><span data-lang="en" class="inline">2. Instructional Media for Computer Graphic Course</span></h3>
+<p class="tools">Adobe Illustrator · Photoshop · Premiere Pro · After Effects · Google Forms</p>
+<ul>
+<li><span data-lang="th" class="show">เขียน Script สำหรับทำ Animation ประกอบการเรียนการสอน</span><span data-lang="en" class="inline">Wrote scripts for educational animations.</span></li>
+<li><span data-lang="th" class="show">บันทึกเสียงพากย์ประกอบ Animation</span><span data-lang="en" class="inline">Recorded voice-overs for the instructional animations.</span></li>
+</ul>
+</div>
+</section>
+<section>
+<h2><span data-lang="th" class="show">กิจกรรมและการอบรม</span><span data-lang="en" class="inline">ACTIVITIES &amp; CERTIFICATIONS</span></h2>
+<div class="activity"><b>2025 / 2568:</b> <span data-lang="th" class="show">เข้าร่วมการสอบวิชาชีพการจัดทำใบกำกับภาษี</span><span data-lang="en" class="inline">Participated in the Professional Examination for Tax Invoice Preparation.</span></div>
+<div class="activity"><b>2026 / 2569:</b> <span data-lang="th" class="show">เข้าร่วมการทดสอบสมรรถนะด้านการใช้คอมพิวเตอร์</span><span data-lang="en" class="inline">Participated in the Computer Literacy Competency Test.</span></div>
+</section>
+</main>
+</div>
+<footer>© <span id="year"></span> Karin Mahachai · Resume</footer>
+</div>
+<script>
+function setLanguage(lang){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-lang]').forEach(el=>{
+    const active=el.dataset.lang===lang;
+    el.classList.toggle('show',active);
+    if(el.classList.contains('inline')) el.style.display=active?'inline':'none';
+    else el.style.display=active?'block':'none';
+  });
+  document.getElementById('thBtn').classList.toggle('active',lang==='th');
+  document.getElementById('enBtn').classList.toggle('active',lang==='en');
+  document.title=(lang==='th'?'กรินทร์ มหาชัย':'Karin Mahachai')+' | Resume';
+}
+document.getElementById('year').textContent=new Date().getFullYear();
+setLanguage('th');
+</script>
+</body>
+</html>
